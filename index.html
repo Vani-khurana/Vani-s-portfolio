@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const nav = document.querySelector("nav");
+
+  menuToggle.addEventListener("click", () => {
+    nav.classList.toggle("show");
+
+  });
+  
+</script>
+
+    <title>Portfolio Website</title>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">Vani</a>
+  <!-- Hamburger Menu Button -->
+<div class="menu-toggle" id="menu-toggle">
+  <i class="fas fa-bars"></i>
+</div>
+
+  <nav>
+    <!-- Skills Dropdown -->
+    <details class="nav-dropdown">
+      <summary>Skills <ion-icon name="chevron-down"></ion-icon></summary>
+      <ul class="dropdown-list">
+        <li><strong>Languages</strong></li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>ReactJS</li>
+        <li>SQL</li>
+        <li><strong>Domain Specific</strong></li>
+        <li>Google Cloud</li>
+        <li>OOPS</li>
+        <li>Operating Systems</li>
+        <li>DBMS</li>
+        <li>Computer Networks</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Git</li>
+        <li>Github</li>
+      </ul>
+    </details>
+
+    <!-- Education Dropdown -->
+    <details class="nav-dropdown">
+      <summary>Education <ion-icon name="chevron-down"></ion-icon></summary>
+      <ul class="dropdown-list">
+        <li><strong>Chandigarh University</strong><br>2023 — 2027<br>Bachelor of Engineering in Computer Science</li>
+        <li><strong>Shivalik School</strong><br>2021 — 2022<br>Intermediate</li>
+        <li><strong>Sarvahitkari School</strong><br>2019 — 2020<br>Matriculation</li>
+      </ul>
+    </details>
+
+    <!-- Projects Dropdown -->
+    <details class="nav-dropdown">
+      <summary>Projects <ion-icon name="chevron-down"></ion-icon></summary>
+      <ul class="dropdown-list">
+        <li>Portfolio Website</li>
+        <li>Face Recognition System</li>
+        <li>Resume Analyzer</li>
+        <li>Sentiment Analysis</li>
+      </ul>
+    </details>
+
+    <!-- Certifications Dropdown -->
+    <details class="nav-dropdown">
+      <summary>Certifications <ion-icon name="chevron-down"></ion-icon></summary>
+      <ul class="dropdown-list">
+        <li>Web Development</li>
+        <li>Java</li>
+        <li>Data Structures & Algorithms (DSA)</li>
+      </ul>
+    </details>
+
+    <!-- Contact Dropdown -->
+    <details class="nav-dropdown">
+      <summary>Contact <ion-icon name="chevron-down"></ion-icon></summary>
+      <ul class="contacts-list">
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+          <div class="contact-info">
+            <p class="contact-title">Email</p>
+            <a href="mailto:vanikhurana126@gmail.com" class="contact-link">vanikhurana126@gmail.com</a>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+          <div class="contact-info">
+            <p class="contact-title">Phone</p>
+            <a href="tel:+916284081837" class="contact-link">+91 6284081837</a>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="calendar-outline"></ion-icon></div>
+          <div class="contact-info">
+            <p class="contact-title">Birthday</p>
+            <time datetime="2006-08-22">22 August 2006</time>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+          <div class="contact-info">
+            <p class="contact-title">Location</p>
+            <address>Sri Muktsar Sahib, Punjab</address>
+          </div>
+        </li>
+      </ul>
+    </details>
+  </nav>
+</header>
+
+<section class="home">
+  <div class="home-img">
+    <img src="main.jpg" alt="">
+  </div>
+  <div class="home-content">
+    <h1>Hi, I'm <span class="intro">Vani</span></h1>
+    <div class="info-content">
+      <h1 class="title">Full Stack Developer</h1>
+    </div>
+    <h3 class="text">I'm a Computer Science and Engineering student at Chandigarh University,
+      passionate about technology, innovation, and solving real-world problems through code.</h3>
+
+    <!-- About / Skills Section -->
+<section class="about" id="about">
+  <h2 class="section-title">🚀 What I Do</h2>
+  <p class="about-text">
+    I specialize in <span>Web Development</span> and <span>Python</span>, 
+    with a growing interest in <span>AI/ML</span>, <span>IoT</span>, and 
+    <span>Cloud Technologies</span>. From building smart systems with facial recognition 
+    to designing sleek user interfaces, I love blending creativity with functionality.
+  </p>
+
+  <h2 class="section-title">🛠️ What I’ve Built</h2>
+  <ul class="about-list">
+    <li>🔍 <strong>Portfolio Website</strong></li>
+    <li>🔍 <strong>Face Recognition System</strong> </li>
+    <li>🔍 <strong>Resume Analyzer</strong></li>
+    <li>🔍 <strong>Sentiment Analysis</strong></li>
+  </ul>
+
+  <h2 class="section-title">🌟 Beyond the Code</h2>
+  <ul class="about-list">
+  <li>🧐 Exploring research-oriented learning with a focus on real-world problem solving</li>
+  <li>💼 Actively upskilling through Microsoft Learn, free courses, and hands-on projects</li>
+  <li>☁️ Growing my cloud knowledge through Google Cloud resources and challenges</li>
+  <li>🛠️ Contributing to beginner-friendly open-source projects and hackathon ideas</li>
+  <li>🌱 Passionate about building a strong foundation in tech and community learning</li>
+</ul>
+
+
+  <p class="about-text highlight">
+  💡 I’m in the phase of exploring different technologies — from web to cloud to AI.  
+  I enjoy building, breaking, and rebuilding things while connecting with others who share the same passion.
+</p>
+
+</section>
+
+
+    <section class="service">
+      <h3 class="h3 service-title">Online Presence</h3>
+      <ul class="floating-social-row">
+        <li class="service-item">
+          <a href="" target="_blank" class="social-link linkedin">
+            <img src="https://static.vecteezy.com/system/resources/previews/023/986/970/non_2x/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png.png" alt="LinkedIn">
+          </a>
+        </li>
+        <li class="service-item">
+          <a href="" target="_blank" class="social-link github">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
+          </a>
+        </li>
+        <li class="service-item">
+          <a href="" target="_blank" class="social-link leetcode">
+            <img src="https://cdn.iconscout.com/icon/free/png-256/free-leetcode-logo-icon-download-in-svg-png-gif-file-formats--technology-social-media-vol-4-pack-logos-icons-2944960.png?f=webp" alt="LeetCode">
+          </a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-about">
+      <h3>About Me</h3>
+      <p>Passionate Computer Science student exploring Web Development, AI, and Cloud. Always curious, always learning.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#about">More About me</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+      <h3>Connect</h3>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/YOUR-GITHUB" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://leetcode.com/YOUR-LEETCODE" target="_blank"><i class="fas fa-code"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Vani Khurana | Made with ❤️ and code</p>
+  </div>
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<script>
+  // Ensure only one <details> element is open at a time
+  document.querySelectorAll('details.nav-dropdown').forEach((detail) => {
+    detail.addEventListener('toggle', function () {
+      if (this.open) {
+        document.querySelectorAll('details.nav-dropdown').forEach((other) => {
+          if (other !== this) {
+            other.removeAttribute('open');
+          }
+        });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
